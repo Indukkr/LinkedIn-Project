@@ -8,6 +8,8 @@ spring:
   jpa:
     hibernate:
       ddl-auto: update
+jwt:
+  secretKey: qwerugbjsdcnoknmzYhgbvfsakj4543wfenjk
 
 server:
   port: 8082
