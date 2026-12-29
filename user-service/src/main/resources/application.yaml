@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: user-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/userDB
+    username: postgres
+    password: Indu0202
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+server:
+  port: 8082
