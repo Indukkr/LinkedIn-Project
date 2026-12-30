@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.RestController;
 import java.util.List;
 
 @RestController
-@RequestMapping("/api/v1/connection")
+@RequestMapping("/api/v1/connections")
 @RequiredArgsConstructor
 public class ConnectionsController {
 
